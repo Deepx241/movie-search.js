@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineScope - Movie Search</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="#">Cine<span>Scope</span></a>
+
+        <nav>
+            <button id="discover-tab" class="active">Discover</button>
+            <button id="favorites-tab">
+                My Watchlist <span id="favorite-count">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="eyebrow">THE MOVIE EXPLORER</p>
+            <h1>Find your next<br><span>great watch.</span></h1>
+            <p>Search movies and series, explore their details and save your favourites.</p>
+
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search a movie or series..."
+                >
+                <button type="submit">Search →</button>
+            </form>
+        </section>
+
+        <section class="results-section">
+            <div class="section-heading">
+                <h2 id="section-title">Popular searches</h2>
+                <p id="result-meta">Search to explore titles</p>
+            </div>
+
+            <div id="message">
+                <h3>What are you in the mood for?</h3>
+                <p>Search for a movie above to see results.</p>
+            </div>
+
+            <div id="loading" class="hidden">
+                Searching for movies...
+            </div>
+
+            <div id="results" class="movie-grid"></div>
+        </section>
+
+    </main>
+
+    <!-- Movie details modal -->
+    <div id="details-modal" class="modal hidden">
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <div class="modal-card">
+            <button id="close-modal" class="close-button">×</button>
+            <div id="modal-content"></div>
+        </div>
+    </div>
+
+</body>
+</html>
